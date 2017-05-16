@@ -1,5 +1,3 @@
-# Thiết lập đồ họa trên bàn cờ (2D)
-
 Ở trang này sẽ giải thích cơ bản về phần đồ họa của bàn cờ vua trên 2D như thế nào, để phục vụ tốt hơn cho việc xây dựng thuật toán Minimax.
 
 **Mục lục**
