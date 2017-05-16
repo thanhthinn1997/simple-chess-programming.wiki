@@ -2,6 +2,19 @@
 
 Ở trang này sẽ giải thích cơ bản về phần đồ họa của bàn cờ vua trên 2D như thế nào, để phục vụ tốt hơn cho việc xây dựng thuật toán Minimax.
 
+**Mục lục**
+
+1. [Bàn cờ](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#b%C3%A0n-c%E1%BB%9D)
+2. [Quân cờ](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#qu%C3%A2n-c%E1%BB%9D)
+3. [Common](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#common)
+4. [Các class quân cờ: King, Queen, Bishop, Knight, Castle, Pawn](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#c%C3%A1c-class-qu%C3%A2n-c%E1%BB%9D-king-queen-bishop-knight-castle-pawn)
+5. [Form](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#form)
+6. [Chess](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#chess)
+7. [ChessSquare : Button](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#chesssquare--button)
+8. [Contributors](https://github.com/thanhthinn1997/simple-chess-programming/wiki/Thi%E1%BA%BFt-l%E1%BA%ADp-%C4%91%E1%BB%93-h%E1%BB%8Da-tr%C3%AAn-b%C3%A0n-c%E1%BB%9D-(2D)#contributors)
+
+***
+
 ## Bàn cờ
 
 Bàn cờ gồm 64 ô cờ, tất cả được thừa kế từ lớp button có sẵn trong **C#**. ( đọc thêm về _button_ ), ta dùng những _properties_ của _button_ như _image_, _backcolor_, _OnClick_, v.v đã có sẵn. Thực chất bàn cờ là một loạt các _button_ được xếp cạnh nhau, mỗi ô cờ là một _button_.
